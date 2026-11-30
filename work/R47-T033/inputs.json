@@ -1,0 +1,38 @@
+{
+  "task": "R47-T033",
+  "exercise": "sieve",
+  "diagnostic_cases": [
+    {
+      "name": "no primes under two",
+      "test_id": "88529125-c4ce-43cc-bb36-1eb4ddd7b44f",
+      "input": 1,
+      "expected": []
+    },
+    {
+      "name": "find first prime",
+      "test_id": "4afe9474-c705-4477-9923-840e1024cc2b",
+      "input": 2,
+      "expected": [
+        2
+      ]
+    },
+    {
+      "name": "find primes up to 10",
+      "test_id": "974945d8-8cd9-4f00-9463-7d813c7f17b7",
+      "input": 10,
+      "expected": [
+        2,
+        3,
+        5,
+        7
+      ]
+    }
+  ],
+  "full_enabled_suite": [
+    "no primes under two",
+    "find first prime",
+    "find primes up to 10",
+    "limit is prime",
+    "find primes up to 1000"
+  ]
+}

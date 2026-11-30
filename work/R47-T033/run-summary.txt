@@ -1,0 +1,4 @@
+PASS: reference passed 5/5 enabled exercise cases.
+PASS: mutant was rejected by 'find first prime' (test ID 4afe9474-c705-4477-9923-840e1024cc2b, input 2).
+PASS: mutant run executed 5 tests and had 1 expected failure.
+Learner solution and repository test files were not modified.

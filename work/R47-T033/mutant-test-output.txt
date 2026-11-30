@@ -1,0 +1,38 @@
+[tests] tsc: ✅, tstyche: ❌, jest: ✅, 
+[tests] tsc (compile)
+[tests] tstyche (implementation tests)
+FAIL ./sieve.test.ts
+  Sieve
+    ✓ no primes under two
+    ✕ find first prime (1 ms)
+    ✓ find primes up to 10
+    ✓ limit is prime
+    ✓ find primes up to 1000 (1 ms)
+
+  ● Sieve › find first prime
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 1
+
+    - Array [
+    -   2,
+    - ]
+    + Array []
+
+      10 |   it('find first prime', () => {
+      11 |     const expected = [2]
+    > 12 |     expect(primes(2)).toEqual(expected)
+         |                       ^
+      13 |   })
+      14 |
+      15 |   it('find primes up to 10', () => {
+
+      at Object.toEqual (sieve.test.ts:12:23)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 4 passed, 5 total
+Snapshots:   0 total
+Time:        0.192 s
+Ran all test suites.

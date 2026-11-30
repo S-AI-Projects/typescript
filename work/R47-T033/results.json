@@ -1,0 +1,28 @@
+{
+  "task": "R47-T033",
+  "exercise": "sieve",
+  "enabled_case_count": 5,
+  "original_skipped_case_count": 4,
+  "reference": {
+    "returncode": 0,
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "all_cases_passed": true
+  },
+  "mutant": {
+    "change": "Replace the limit === 2 branch's return [limit] with return [].",
+    "returncode": 253,
+    "total": 5,
+    "passed": 4,
+    "failed": 1,
+    "rejected_by": "find first prime",
+    "test_id": "4afe9474-c705-4477-9923-840e1024cc2b",
+    "input": 2,
+    "expected": [
+      2
+    ],
+    "mutant_result": []
+  },
+  "minimal_diagnostic_input": 2
+}
