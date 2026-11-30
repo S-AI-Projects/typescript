@@ -1,0 +1,44 @@
+[
+  {
+    "name": "zero steps for one",
+    "input": 1,
+    "expected": 0,
+    "expects_error": false
+  },
+  {
+    "name": "divide if even",
+    "input": 16,
+    "expected": 4,
+    "expects_error": false
+  },
+  {
+    "name": "even and odd steps",
+    "input": 12,
+    "expected": 9,
+    "expects_error": false
+  },
+  {
+    "name": "Large number of even and odd steps",
+    "input": 1000000,
+    "expected": 152,
+    "expects_error": false
+  },
+  {
+    "name": "zero is an error",
+    "input": 0,
+    "expected": "Only positive integers are allowed",
+    "expects_error": true
+  },
+  {
+    "name": "negative value is an error",
+    "input": -15,
+    "expected": "Only positive integers are allowed",
+    "expects_error": true
+  },
+  {
+    "name": "non-integer value is an error",
+    "input": 3.1415,
+    "expected": "Only positive integers are allowed",
+    "expects_error": true
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "zero steps for one",
+    "input": 1,
+    "expected": 0,
+    "expects_error": false,
+    "before": 0,
+    "beforeError": null,
+    "after": 0,
+    "afterError": null,
+    "matchesBeforeAfter": true,
+    "matchesExpected": true
+  },
+  {
+    "name": "divide if even",
+    "input": 16,
+    "expected": 4,
+    "expects_error": false,
+    "before": 4,
+    "beforeError": null,
+    "after": 4,
+    "afterError": null,
+    "matchesBeforeAfter": true,
+    "matchesExpected": true
+  },
+  {
+    "name": "even and odd steps",
+    "input": 12,
+    "expected": 9,
+    "expects_error": false,
+    "before": 9,
+    "beforeError": null,
+    "after": 9,
+    "afterError": null,
+    "matchesBeforeAfter": true,
+    "matchesExpected": true
+  },
+  {
+    "name": "Large number of even and odd steps",
+    "input": 1000000,
+    "expected": 152,
+    "expects_error": false,
+    "before": 152,
+    "beforeError": null,
+    "after": 152,
+    "afterError": null,
+    "matchesBeforeAfter": true,
+    "matchesExpected": true
+  },
+  {
+    "name": "zero is an error",
+    "input": 0,
+    "expected": "Only positive integers are allowed",
+    "expects_error": true,
+    "before": null,
+    "beforeError": "Only positive integers are allowed",
+    "after": null,
+    "afterError": "Only positive integers are allowed",
+    "matchesBeforeAfter": true,
+    "matchesExpected": true
+  },
+  {
+    "name": "negative value is an error",
+    "input": -15,
+    "expected": "Only positive integers are allowed",
+    "expects_error": true,
+    "before": null,
+    "beforeError": "Only positive integers are allowed",
+    "after": null,
+    "afterError": "Only positive integers are allowed",
+    "matchesBeforeAfter": true,
+    "matchesExpected": true
+  },
+  {
+    "name": "non-integer value is an error",
+    "input": 3.1415,
+    "expected": "Only positive integers are allowed",
+    "expects_error": true,
+    "before": null,
+    "beforeError": "Only positive integers are allowed",
+    "after": null,
+    "afterError": "Only positive integers are allowed",
+    "matchesBeforeAfter": true,
+    "matchesExpected": true
+  }
+]
