@@ -1,0 +1,18 @@
+{
+  "python": {
+    "returncode": 0,
+    "output": "Python 3.9.6"
+  },
+  "node": {
+    "returncode": 0,
+    "output": "v26.13.1"
+  },
+  "corepack": {
+    "returncode": 0,
+    "output": "0.36.0"
+  },
+  "yarn": {
+    "returncode": 0,
+    "output": "4.5.1"
+  }
+}

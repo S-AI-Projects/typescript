@@ -1,0 +1,3 @@
+PASS: 43/43 canonical exercise cases executed and passed.
+Included/excluded: 43/0 before; 43/0 after.
+The learner solution and working-tree exercise files were not modified.

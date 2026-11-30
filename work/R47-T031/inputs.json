@@ -1,0 +1,41 @@
+{
+  "exercise": "exercises/practice/rational-numbers",
+  "config": "exercises/practice/rational-numbers/.meta/config.json",
+  "solution_paths": [
+    "rational-numbers.ts"
+  ],
+  "test_paths": [
+    "rational-numbers.test.ts"
+  ],
+  "example_paths": [
+    ".meta/proof.ci.ts"
+  ],
+  "canonical_case_count": 43,
+  "included_before": 43,
+  "excluded_before": 0,
+  "selected_cases": {
+    "0ba4d988-044c-4ed5-9215-4d0bb8d0ae9f": {
+      "name": "Add two positive rational numbers",
+      "expected": {
+        "numerator": 7,
+        "denominator": 6
+      }
+    },
+    "88ebc342-a2ac-4812-a656-7b664f718b6a": {
+      "name": "Add a positive rational number and a negative rational number",
+      "expected": {
+        "numerator": -1,
+        "denominator": 6
+      }
+    },
+    "92ed09c2-991e-4082-a602-13557080205c": {
+      "name": "Add two negative rational numbers",
+      "expected": {
+        "numerator": -7,
+        "denominator": 6
+      }
+    }
+  },
+  "test_script": "corepack yarn node test-runner.mjs",
+  "watch_mode": "disabled by --watch=false in the temporary package script and CI=true"
+}

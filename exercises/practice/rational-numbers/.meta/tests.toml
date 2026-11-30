@@ -11,12 +11,15 @@
 
 [0ba4d988-044c-4ed5-9215-4d0bb8d0ae9f]
 description = "Arithmetic -> Addition -> Add two positive rational numbers"
+comment = "Keep included: Rational.add cross-multiplies the numerators and denominators, then the Rational constructor reduces 1/2 + 2/3 to 7/6. TypeScript number arithmetic supports this positive-input case."
 
 [88ebc342-a2ac-4812-a656-7b664f718b6a]
 description = "Arithmetic -> Addition -> Add a positive rational number and a negative rational number"
+comment = "Keep included: signed TypeScript numbers support the negative numerator. Rational.add computes 1*3 + (-2)*2 over 2*3, and the constructor reduces the result to -1/6; this is not a language limitation."
 
 [92ed09c2-991e-4082-a602-13557080205c]
 description = "Arithmetic -> Addition -> Add two negative rational numbers"
+comment = "Keep included: Rational.add handles both signed numerators in (-1)*3 + (-2)*2 over 2*3, and the constructor reduces the result to -7/6. TypeScript supports signed number arithmetic, so no exclusion is warranted."
 
 [6e58999e-3350-45fb-a104-aac7f4a9dd11]
 description = "Arithmetic -> Addition -> Add a rational number to its additive inverse"

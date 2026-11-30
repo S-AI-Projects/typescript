@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "included_before": 43,
+  "excluded_before": 0,
+  "included_after": 43,
+  "excluded_after": 0,
+  "executed_cases": 43,
+  "passed": 43,
+  "failed": 0,
+  "skipped": 0,
+  "child_return_codes": {
+    "install": 0,
+    "exercise_test_script": 0
+  },
+  "selected_case_results": [
+    {
+      "uuid": "0ba4d988-044c-4ed5-9215-4d0bb8d0ae9f",
+      "test_name": "Add two positive rational numbers",
+      "input": {
+        "left": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "right": {
+          "numerator": 2,
+          "denominator": 3
+        }
+      },
+      "expected": {
+        "numerator": 7,
+        "denominator": 6
+      },
+      "actual": {
+        "numerator": 7,
+        "denominator": 6
+      },
+      "actual_evidence": "The corresponding Jest assertion passed in the reference run",
+      "matches_expected": true
+    },
+    {
+      "uuid": "88ebc342-a2ac-4812-a656-7b664f718b6a",
+      "test_name": "Add a positive rational number and a negative rational number",
+      "input": {
+        "left": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "right": {
+          "numerator": -2,
+          "denominator": 3
+        }
+      },
+      "expected": {
+        "numerator": -1,
+        "denominator": 6
+      },
+      "actual": {
+        "numerator": -1,
+        "denominator": 6
+      },
+      "actual_evidence": "The corresponding Jest assertion passed in the reference run",
+      "matches_expected": true
+    },
+    {
+      "uuid": "92ed09c2-991e-4082-a602-13557080205c",
+      "test_name": "Add two negative rational numbers",
+      "input": {
+        "left": {
+          "numerator": -1,
+          "denominator": 2
+        },
+        "right": {
+          "numerator": -2,
+          "denominator": 3
+        }
+      },
+      "expected": {
+        "numerator": -7,
+        "denominator": 6
+      },
+      "actual": {
+        "numerator": -7,
+        "denominator": 6
+      },
+      "actual_evidence": "The corresponding Jest assertion passed in the reference run",
+      "matches_expected": true
+    }
+  ],
+  "working_tree_modified": false
+}
